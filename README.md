@@ -1,19 +1,27 @@
 # DeveloperPortfolio
 
-Beginner Developer Ecosystem Portfolio demonstrating Linux command-line skills, Bash shell automation, Python REST API integration, Git/GitHub workflows, technical resume & roadmap planning, and developer profile presentation.
+Beginner Developer Ecosystem Portfolio demonstrating Linux system documentation, Bash shell automation, REST API interaction, Git/GitHub workflows, technical resume & roadmap planning, and a live GitHub Pages portfolio website.
 
-## Profiles
-- **GitHub:** https://github.com/PIYUSH-D19
-- **LinkedIn:** https://www.linkedin.com/in/piyush-das-b259bb430
+## Profiles & Live Site
+- **GitHub Profile:** https://github.com/PIYUSH-D19
+- **LinkedIn Profile:** https://www.linkedin.com/in/piyush-das-b259bb430
+- **Live GitHub Pages Portfolio:** https://piyush-d19.github.io/DeveloperPortfolio/
 
 ## Repository Structure
-- `Linux/` — System profile and Linux command outputs (Q1 — CO1)
-- `ShellScripts/` — Bash automation scripts and usage guide (Q2 — CO2)
-- `API/` — Python API script (`fetch_api.py`) and saved JSON output (`response.json`) (Q3 — CO3)
-- `Portfolio/` — Resume PDF (`resume.pdf`), learning roadmap (`roadmap.md`), and LinkedIn profile screenshot (`linkedin_profile.png`) (Q4 — CO4)
-- `Screenshots/` — Supporting screenshots across all sections
+- `Linux/` — System profile (`system_profile.md` with binary conversions) and Linux command outputs (`commands_output.txt`) (Q1 — CO1)
+- `ShellScripts/` — Bash automation scripts (`sysinfo.sh`, `backup.sh`) and output report (`sysinfo_output.txt`) (Q2 — CO2)
+- `API/` — GitHub & JSONPlaceholder API responses (`github_profile.json`, `sample_posts.json`) and REST API summary (`api_summary.md`) (Q3 — CO3)
+- `Portfolio/` — Technical resume (`resume.pdf`) and personalised learning roadmap (`learning_roadmap.md`) (Q4 — CO4)
+- `Screenshots/` — Supporting visual verification across sections
+- `index.html` — GitHub Pages personal portfolio website (Q4 — CO4)
 
-## How to Run
-```bash
-./ShellScripts/sys_check.sh
-python API/fetch_api.py
+## Screenshots
+
+### Backup Script Demo (`ShellScripts/backup.sh`)
+![Backup Script Demo](Screenshots/backup_demo.png)
+
+### GitHub Profile
+![GitHub Profile](Screenshots/github_profile.png)
+
+### LinkedIn Profile
+![LinkedIn Profile](Screenshots/linkedin_profile.png)
