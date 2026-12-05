@@ -1,0 +1,63 @@
+total 34372
+drwxr-xr-x 1 rangadhar das 197609        0 Dec  4 21:22 ./
+drwxr-xr-x 1 rangadhar das 197609        0 Mar 21  2025 ../
+drwxr-xr-x 1 rangadhar das 197609        0 Jun  6  2024 .Xilinx/
+drwxr-xr-x 1 rangadhar das 197609        0 Aug 14  2024 .anaconda/
+-rw-r--r-- 1 rangadhar das 197609    16295 Dec  4 21:22 .bash_history
+drwxr-xr-x 1 rangadhar das 197609        0 Nov  7 00:24 .cache/
+-rw-r--r-- 1 rangadhar das 197609       25 Aug 14  2024 .condarc
+drwxr-xr-x 1 rangadhar das 197609        0 Aug 14  2024 .continuum/
+drwxr-xr-x 1 rangadhar das 197609        0 Aug 30 20:18 .copilot/
+-rw-r--r-- 1 rangadhar das 197609      212 Nov 16 11:05 .gitconfig
+drwxr-xr-x 1 rangadhar das 197609        0 Dec  5  2023 .idlerc/
+drwxr-xr-x 1 rangadhar das 197609        0 Aug 14  2024 .ipynb_checkpoints/
+drwxr-xr-x 1 rangadhar das 197609        0 Aug 14  2024 .ipython/
+drwxr-xr-x 1 rangadhar das 197609        0 Aug 14  2024 .jupyter/
+-rw-r--r-- 1 rangadhar das 197609       26 Nov 22 21:14 .lesshst
+drwxr-xr-x 1 rangadhar das 197609        0 Sep  2 11:19 .local/
+drwxr-xr-x 1 rangadhar das 197609        0 Dec  3 19:49 .matplotlib/
+drwxr-xr-x 1 rangadhar das 197609        0 Nov  9  2023 .thumbnails/
+-rw-r--r-- 1 rangadhar das 197609     2723 Dec  4 15:25 .viminfo
+drwxr-xr-x 1 rangadhar das 197609        0 Sep 13 17:48 .vscode/
+drwxr-xr-x 1 rangadhar das 197609        0 Aug 30 20:12 .vscode-shared/
+drwxr-xr-x 1 rangadhar das 197609        0 Mar 22  2025 AppData/
+lrwxrwxrwx 1 rangadhar das 197609       38 Mar 21  2025 Application Data -> /c/Users/rangadhar das/AppData/Roaming/
+drwxr-xr-x 1 rangadhar das 197609        0 Mar 22  2025 Contacts/
+lrwxrwxrwx 1 rangadhar das 197609       66 Mar 21  2025 Cookies -> /c/Users/rangadhar das/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 rangadhar das 197609        0 Dec 15  2023 Creative Cloud Files/
+drwxr-xr-x 1 rangadhar das 197609        0 Dec  5 18:12 Documents/
+drwxr-xr-x 1 rangadhar das 197609        0 Dec  4 21:28 Downloads/
+drwxr-xr-x 1 rangadhar das 197609        0 Mar 22  2025 Favorites/
+-rw-r--r-- 1 rangadhar das 197609     4735 Dec  4 14:41 LEARNING_ROADMAP.md
+drwxr-xr-x 1 rangadhar das 197609        0 Mar 22  2025 Links/
+lrwxrwxrwx 1 rangadhar das 197609       36 Mar 21  2025 Local Settings -> /c/Users/rangadhar das/AppData/Local/
+drwxr-xr-x 1 rangadhar das 197609        0 Mar 22  2025 Music/
+lrwxrwxrwx 1 rangadhar das 197609       32 Mar 21  2025 My Documents -> /c/Users/rangadhar das/Documents/
+-rw-r--r-- 1 rangadhar das 197609    65536 Mar 21  2025 NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TM.blf
+-rw-r--r-- 1 rangadhar das 197609   524288 Mar 21  2025 NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 rangadhar das 197609   524288 Mar 21  2025 NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TMContainer00000000000000000002.regtrans-ms
+lrwxrwxrwx 1 rangadhar das 197609       74 Mar 21  2025 NetHood -> /c/Users/rangadhar das/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 rangadhar das 197609        0 Jan 26  2024 OneDrive/
+drwxr-xr-x 1 rangadhar das 197609        0 Nov 22 21:55 Postman/
+lrwxrwxrwx 1 rangadhar das 197609       74 Mar 21  2025 PrintHood -> /c/Users/rangadhar das/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+lrwxrwxrwx 1 rangadhar das 197609       63 Mar 21  2025 Recent -> /c/Users/rangadhar das/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 rangadhar das 197609        0 Jul 14 13:31 Saved Games/
+drwxr-xr-x 1 rangadhar das 197609        0 Mar 22  2025 Searches/
+lrwxrwxrwx 1 rangadhar das 197609       63 Mar 21  2025 SendTo -> /c/Users/rangadhar das/AppData/Roaming/Microsoft/Windows/SendTo/
+lrwxrwxrwx 1 rangadhar das 197609       67 Mar 21  2025 Start Menu -> /c/Users/rangadhar das/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 rangadhar das 197609       66 Mar 21  2025 Templates -> /c/Users/rangadhar das/AppData/Roaming/Microsoft/Windows/Templates/
+drwxr-xr-x 1 rangadhar das 197609        0 Dec  5 13:59 Videos/
+drwxr-xr-x 1 rangadhar das 197609        0 Oct 14 20:16 WPS Cloud Files/
+drwxr-xr-x 1 rangadhar das 197609        0 Nov  5  2023 ansel/
+-rw-r--r-- 1 rangadhar das 197609   155777 Aug 14  2024 convolution.ipynb
+drwxr-xr-x 1 rangadhar das 197609        0 Nov 16 11:07 cse103_lab/
+drwxr-xr-x 1 rangadhar das 197609        0 Dec  4 21:22 developer-portfolio/
+-rw-r--r-- 1 rangadhar das 197609 22020096 Dec  5 03:47 ntuser.dat
+-rw-r--r-- 1 rangadhar das 197609  5242880 Mar 21  2025 ntuser.dat.log1
+-rw-r--r-- 1 rangadhar das 197609  5364736 Mar 21  2025 ntuser.dat.log2
+-rw-r--r-- 1 rangadhar das 197609    65536 Apr 13  2025 ntuser.dat{a2dd9e1c-188a-11f0-aa2a-48684a7a1b2d}.TM.blf
+-rw-r--r-- 1 rangadhar das 197609   524288 Apr 13  2025 ntuser.dat{a2dd9e1c-188a-11f0-aa2a-48684a7a1b2d}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 rangadhar das 197609   524288 Apr 13  2025 ntuser.dat{a2dd9e1c-188a-11f0-aa2a-48684a7a1b2d}.TMContainer00000000000000000002.regtrans-ms
+-rw-r--r-- 1 rangadhar das 197609       20 Mar 22  2025 ntuser.ini
+drwxr-xr-x 1 rangadhar das 197609        0 Nov  5  2023 pankaj/
+-rw-r--r-- 1 rangadhar das 197609     5645 Nov 22 22:02 users.json
