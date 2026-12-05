@@ -1,0 +1,12 @@
+==========================================
+Name: Piyush Das | Roll No: 2601010048 | Date: Sat Dec  5 19:16:50 IST 2026
+==========================================
+CPU: x86_64 | Cores: 12
+
+Top 3 Processes by CPU:
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      490     480     480      18608  pty0      197609 19:16:51 /usr/bin/ps
+      480      11     480      13444  pty0      197609 19:16:50 /usr/bin/bash
+       11      10      11      18780  pty0      197609 18:10:43 /usr/bin/bash
+
+Report generated successfully.
