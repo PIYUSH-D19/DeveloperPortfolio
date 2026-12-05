@@ -1,29 +1,32 @@
-=== USER & SYSTEM ===
+=== 1. CURRENT USER & SYSTEM ===
 rangadhar das
 MINGW64_NT-10.0-26300 MUGIWARA 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
 
-=== DIRECTORY & FILES ===
+=== 2. CURRENT DIRECTORY & FILES ===
 /c/Users/rangadhar das/Documents/DeveloperPortfolio
 total 13
 drwxr-xr-x 1 rangadhar das 197609  0 Dec  5 18:12 ./
 drwxr-xr-x 1 rangadhar das 197609  0 Dec  5 18:12 ../
-drwxr-xr-x 1 rangadhar das 197609  0 Dec  5 18:30 .git/
+drwxr-xr-x 1 rangadhar das 197609  0 Dec  5 18:35 .git/
 drwxr-xr-x 1 rangadhar das 197609  0 Dec  5 18:12 API/
-drwxr-xr-x 1 rangadhar das 197609  0 Dec  5 18:30 Linux/
+drwxr-xr-x 1 rangadhar das 197609  0 Dec  5 18:34 Linux/
 drwxr-xr-x 1 rangadhar das 197609  0 Dec  5 18:12 Portfolio/
 -rw-r--r-- 1 rangadhar das 197609 20 Dec  5 18:12 README.md
 drwxr-xr-x 1 rangadhar das 197609  0 Dec  5 18:12 Screenshots/
 drwxr-xr-x 1 rangadhar das 197609  0 Dec  5 18:12 ShellScripts/
 
-=== DISK USAGE ===
+=== 3. DISK USAGE ===
 Filesystem      Size  Used Avail Use% Mounted on
 D:/Git          150G   54G   97G  36% /
 C:              175G  139G   36G  80% /c
 E:              152G  106G   46G  70% /e
 
-=== PROCESSES ===
+=== 4. RUNNING PROCESSES ===
      UID     PID    PPID  TTY        STIME COMMAND
-rangadha     141      11 pty0     18:34:22 ps -ef 
-rangadha     142      11 pty0     18:34:22 head -n 10 
+rangadha     207      11 pty0     18:37:07 /usr/bin/bash
 rangadha      11      10 pty0     18:10:43 /usr/bin/bash --login -i 
 rangadha      10       1 ?        18:10:43 usr/bin/mintty --nodaemon -o AppID=GitForWindows.Bash -o AppLaunchCmd=D:\Git\git-bash.exe -o AppName=Git Bash -i D:\Git\git-bash.exe --store-taskbar-properties -- /usr/bin/bash --login -i 
+rangadha     206      11 pty0     18:37:07 ps -ef 
+
+=== 5. SEARCHING TEXT WITH GREP ===
+- **Kernel Version:** 3.6.10-5a1665c8.x86_64
