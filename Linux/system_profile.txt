@@ -1,1 +1,8 @@
-MINGW64_NT-10.0-26300 MUGIWARA 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+# Linux System Profile
+
+- **OS / Distro:** (e.g., Ubuntu 24.04 / WSL2 Ubuntu)
+- **Kernel Version:** (`uname -r`)
+- **Architecture:** (`uname -m`)
+- **Current User & Shell:** (`whoami`, `echo $SHELL`)
+- **CPU & Memory:** (`lscpu | head -n 15`, `free -h`)
+- **Disk Usage:** (`df -h`)
